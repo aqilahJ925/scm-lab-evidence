@@ -1,0 +1,8 @@
+Q1. How do issues and pull requests together support change control?
+Issue and pull request work together to enforce traceability from the initial request to the final code change. An issue formally explain why a change needed and what needs to be done before any code is written. A pull request then lets us propose the actual changes on a separate branch, get feedback and link back to the issue using keywords like 'Closes #1'. Once merged, GitHub closes the issue automatically and leaves a clear record of what was changed and why.
+
+Q2. Why did the conflict in Part 4 happen and how could a team reduce such conflicts?
+The conflict in Part 4 happened because branch-a and branch-b both started from the same version of main and edited the exact same line in session2/conflict-demo.md differently. Since both branches changed the same spot, Git could not guess which version to keep and paused the merge for a human to fix. A team can reduce these conflicts by keeping branches small, pulling the latest updates from main often, and communicating so two people do not edit the same file lines at the same time.
+
+Q3. What would be lost if people merged straight into main without a pull request? 
+If people merged directly into main without a pull request, nobody would review the code beforehand, making it easy for bugs or mistakes to break the project. The team would also lose the comment thread where teammates discuss changes, ask questions, and check that all requirements were met. Finally, we would lose the automatic link between the code and the Issue, making it hard to know why a change was made later on
